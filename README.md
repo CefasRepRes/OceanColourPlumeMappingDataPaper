@@ -2,8 +2,9 @@
 
 The link to the paper is here: (TO ADD)
 
-Main contributor: Tiago Silva
-Supporting contributor: Lenka Fronkova
+**Main contributor:** Tiago Silva
+
+**Supporting contributor:** Lenka Fronkova
 
 ## Processing workflow
 
