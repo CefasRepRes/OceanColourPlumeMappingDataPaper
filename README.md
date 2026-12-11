@@ -2,6 +2,9 @@
 
 The link to the paper is here: (TO ADD)
 
+Main contributor: Tiago Silva
+Supporting contributor: Lenka Fronkova
+
 ## Processing workflow
 
 Run the stages in the order shown below. The first three stages prepare and process individual satellite scenes; the final stage aggregates the resulting daily Forel–Ule Index (FUI) values over a chosen period.
@@ -113,6 +116,6 @@ Period-aggregated FUI and summary statistics
 ## External software and resources
 
 - [EUMETSAT Data Store](https://data.eumetsat.int/): Satellite-product access and API credentials.
-- [EUMDAC](https://github.com/eumetsat/eumdac): Python client used for EUMETSAT Data Store access.
+- [EUMDAC](https://pypi.org/project/eumdac/): Python client used for EUMETSAT Data Store access.
 - [POLYMER](https://www.hygeos.com/polymer): Atmospheric correction for ocean-colour imagery.
 - [FUME, jobel-openscience](https://github.com/jobel-openscience/FUME): Python Forel–Ule Index implementation based on the original MATLAB `Compute_FUI.m` by Shungu Garaba.
