@@ -1,0 +1,24 @@
+name: fui-plume
+channels:
+  - conda-forge
+dependencies:
+  - python
+  - pip
+  - ipykernel
+  - numpy
+  - pandas
+  - xarray
+  - dask
+  - netcdf4
+  - scipy
+  - matplotlib
+  - cartopy
+  - rasterio
+  - pyproj
+  - shapely
+  - requests
+  - pip:
+      - eumdac
+      - mpl-scatter-density
+# POLYMER (version 4.14 used in the paper) and FUME's fume.py must be
+# installed or made available separately; see the repository README.
