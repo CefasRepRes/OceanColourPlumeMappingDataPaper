@@ -120,3 +120,11 @@ Period-aggregated FUI and summary statistics
 - [EUMDAC](https://pypi.org/project/eumdac/): Python client used for EUMETSAT Data Store access.
 - [POLYMER](https://www.hygeos.com/polymer): Atmospheric correction for ocean-colour imagery.
 - [FUME, jobel-openscience](https://github.com/jobel-openscience/FUME): Python Forel–Ule Index implementation based on the original MATLAB `Compute_FUI.m` by Shungu Garaba.
+
+## Licence
+
+This repository is licensed under the Open Government Licence v3.0 (OGL-UK-3.0).
+© Crown copyright.
+Unless otherwise stated, the materials in this repository are available for reuse under the terms of the Open Government Licence v3.0.
+For more information, please see here: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/.
+
