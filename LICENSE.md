@@ -1,4 +1,4 @@
-# Licence
+# License
 
 ## Open Government Licence v3.0 (OGL-UK-3.0)
 
