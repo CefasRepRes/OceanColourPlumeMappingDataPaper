@@ -121,7 +121,7 @@ Period-aggregated FUI and summary statistics
 - [POLYMER](https://www.hygeos.com/polymer): Atmospheric correction for ocean-colour imagery.
 - [FUME, jobel-openscience](https://github.com/jobel-openscience/FUME): Python Forel–Ule Index implementation based on the original MATLAB `Compute_FUI.m` by Shungu Garaba.
 
-## Licence
+## License
 
 This repository is licensed under the Open Government Licence v3.0 (OGL-UK-3.0).
 © Crown copyright.
