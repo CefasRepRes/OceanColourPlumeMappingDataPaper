@@ -25,10 +25,11 @@ Run the stages in the order shown below. The first three stages prepare and proc
 - Install packages with conda. If adding to an existing environmnet use
 ```
     conda env update --name <existing-env-name> --file environment.yml
+    conda activate <existing-env-name>
 ```
 Alternatively, if you want to create a separate environment, `fui-plume`, use
 ````
-    conda env update --file environment.yml
+    conda env create --file environment.yml
     conda activate fui-plume
 ````
 - An installed and working version of **[POLYMER](https://www.hygeos.com/polymer)** atmospheric correction in the Python environment used for Stage 3. In the paper above, we use Polymer version 4.14.
@@ -80,7 +81,7 @@ Configure the following paths in the script or shell wrapper, as appropriate:
 - `polymer_fu_regrid.sh`: Shell wrapper for processing.
 - `polymer_fu_regrids.py`: Python processing script.
 - `regrid_utils.py`: Supporting regridding functions required by the processing code.
-- `FUME`: Forel–Ule Index computation, provided by [FUME](https://github.com/CefasRepRes/FUME).
+- **FUME**: Forel–Ule Index computation, provided by [FUME](https://github.com/CefasRepRes/FUME).
 - **POLYMER**: Atmospheric-correction software, which must be installed and accessible in the Python environment used by the job.
 
 
