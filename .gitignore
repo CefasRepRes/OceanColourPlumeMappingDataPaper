@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments and local secrets
+.venv/
+venv/
+.env
+.env.*
+*credentials*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Downloaded and generated satellite products
+*.zip
+*.SEN3/
+*.polymer.nc
+*.L2.nc
+*.FU.L2.nc
+*.L2.tif
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/

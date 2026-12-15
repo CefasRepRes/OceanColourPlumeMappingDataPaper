@@ -1,8 +1,5 @@
 #!/bin/bash
 
-#SBATCH --account=riverplumes
-#SBATCH --partition=standard
-#SBATCH --qos=high
 #SBATCH -o polfuregrid%j.out
 #SBATCH -e polfuregrid%j.err
 #SBATCH --time=47:59:00

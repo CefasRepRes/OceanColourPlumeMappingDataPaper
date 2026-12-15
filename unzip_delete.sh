@@ -1,8 +1,5 @@
 #!/bin/bash
 
-#SBATCH --account=riverplumes
-#SBATCH --partition=standard
-#SBATCH --qos=standard
 #SBATCH --job-name=unzip
 #SBATCH -o unzip_delete%j.out
 #SBATCH -e unzip_delete%j.err

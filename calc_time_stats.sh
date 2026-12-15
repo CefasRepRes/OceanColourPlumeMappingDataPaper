@@ -1,8 +1,5 @@
 #!/bin/sh
 
-#SBATCH --account=riverplumes
-#SBATCH --partition=standard
-#SBATCH --qos=long
 #SBATCH --job-name=cstats
 #SBATCH -o cstats%j.out
 #SBATCH -e cstats%j.err

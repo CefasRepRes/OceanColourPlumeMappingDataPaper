@@ -1,8 +1,5 @@
 #!/bin/bash
 
-#SBATCH --account=riverplumes
-#SBATCH --partition=standard
-#SBATCH --qos=standard
 #SBATCH --job-name=eumetsat
 #SBATCH -o eumetsat%j.out
 #SBATCH -e eumetsat%j.err
